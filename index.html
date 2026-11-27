@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sheik Abdullah | Portfolio</title>
+    <meta name="description" content="Mechanical Engineering student interested in AI, assistive technology and smart cities.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        document.documentElement.classList.add('js');
+        setTimeout(function () { document.documentElement.classList.add('ready'); }, 4500);
+    </script>
+</head>
+<body>
+
+    <div class="loader">
+        <div class="count" id="count">0</div>
+        <div class="loadbar"><span id="loadbar"></span></div>
+    </div>
+
+    <div class="progress" id="progress"></div>
+    <canvas id="fx"></canvas>
+    <div class="glow" id="glow"></div>
+
+    <nav>
+        <a href="#home" class="logo">SA</a>
+        <div class="links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="stage hero-in">
+            <div class="slash s1"></div>
+            <div class="slash s2"></div>
+            <div class="photowrap" id="tilt">
+                <div class="photo">
+                    <img src="profile.jpg" alt="Sheik Abdullah">
+                    <div class="scan"></div>
+                </div>
+            </div>
+        </div>
+
+        <p class="tag hero-in d1">Mechanical Engineering Student</p>
+        <h1 class="hero-in d2">
+            <span class="glitch" data-text="SHEIK">SHEIK</span>
+            <span class="glitch outline" data-text="ABDULLAH">ABDULLAH</span>
+        </h1>
+        <p class="sub hero-in d3">Engineering. Technology. Innovation.</p>
+
+        <div class="buttons hero-in d4">
+            <a class="btn primary" href="#projects">View my work</a>
+            <a class="btn" href="#contact">Contact me</a>
+        </div>
+
+        <div class="stats hero-in d5">
+            <div><b class="num" data-count="2">0</b><span>Projects</span></div>
+            <div><b class="num" data-count="6">0</b><span>Core skills</span></div>
+            <div><b class="num" data-count="6">0</b><span>Interests</span></div>
+        </div>
+    </header>
+       <div class="marquee">
+        <div class="track">
+            <span>FUSION 360</span><span>C PROGRAMMING</span><span>PYTHON</span><span>MECHANICAL DESIGN</span><span>3D DESIGN</span><span>ROBOTICS</span>
+            <span>FUSION 360</span><span>C PROGRAMMING</span><span>PYTHON</span><span>MECHANICAL DESIGN</span><span>3D DESIGN</span><span>ROBOTICS</span>
+        </div>
+       </div>
+            <section id="skills" class="reveal">
+        <h2>Skills<i>.</i></h2>
+        <div class="chips">
+            <span>
+                <svg viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12"/><path d="M3 7l9 5 9-5"/></svg>
+                Fusion 360
+            </span>
+            <span>
+                <svg viewBox="0 0 24 24"><polyline points="8,6 2,12 8,18"/><polyline points="16,6 22,12 16,18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+                C Programming
+            </span>
+            <span>
+                <svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>
+                Python
+            </span>
+            <span>
+                <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><polyline points="7,15 11,9 14,13 20,5"/></svg>
+                MATLAB
+            </span>
+            <span>
+                <svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="12" cy="12" r="2.5"/><circle cx="19" cy="12" r="2.5"/><line x1="7" y1="7" x2="10" y2="11"/><line x1="7" y1="17" x2="10" y2="13"/><line x1="14.5" y1="12" x2="16.5" y2="12"/></svg>
+                AI Fundamentals
+            </span>
+        </div>
+
+        <h3 class="mini">Currently Learning</h3>
+        <div class="chips alt">
+            <span>3D Design</span>
+            <span>Engineering Drawing</span>
+            <span>Manufacturing Processes</span>
+            <span>Engineering Mechanics</span>
+        </div>
+
+        <h3 class="mini">Interests</h3>
+        <div class="chips alt">
+            <span>Mechanical Design</span>
+            <span>CAD &amp; 3D Design</span>
+            <span>Manufacturing</span>
+            <span>Automotive Engineering</span>
+            <span>Robotics</span>
+            <span>Assistive Technology</span>
+        </div>
+            </section>
+      <section id="projects" class="reveal">
+        <h2>Projects<i>.</i></h2>
+        <div class="cards">
+
+            <article class="card">
+                <div class="art">
+                    <svg viewBox="0 0 160 100">
+                        <rect x="62" y="50" width="40" height="36" rx="14"/>
+                        <rect x="64" y="24" width="8" height="30" rx="4"/>
+                        <rect x="74" y="16" width="8" height="38" rx="4"/>
+                        <rect x="84" y="18" width="8" height="36" rx="4"/>
+                        <rect x="94" y="26" width="8" height="28" rx="4"/>
+                        <rect x="46" y="54" width="8" height="26" rx="4" transform="rotate(-35 50 67)"/>
+                        <path d="M114 40q12 10 0 22"/>
+                        <path d="M124 30q20 20 0 42"/>
+                    </svg>
+                </div>quee
+                <h3>Indian Sign Language</h3>
+                <p class="subtitle">Sign language communication project</p>
+                <p>A project that helps bridge the communication gap between deaf or hard-of-hearing people and everyone else by working with Indian Sign Language.</p>
+                <a href="https://github.com/Sheik-Abdullah-0786" target="_blank" rel="noopener">View on GitHub</a>
+            </article>
+
+            <article class="card">
+                <div class="art">
+                    <svg viewBox="0 0 160 100">
+                        <rect x="24" y="52" width="22" height="38"/>
+                        <rect x="50" y="36" width="26" height="54"/>
+                        <rect x="80" y="58" width="20" height="32"/>
+                        <line x1="14" y1="90" x2="146" y2="90"/>
+                        <line x1="57" y1="46" x2="69" y2="46"/>
+                        <line x1="57" y1="58" x2="69" y2="58"/>
+                        <line x1="57" y1="70" x2="69" y2="70"/>
+                        <path d="M122 14c-8 0-14 6-14 14 0 10 14 26 14 26s14-16 14-26c0-8-6-14-14-14z"/>
+                        <circle cx="122" cy="28" r="5"/>
+                    </svg>
+                </div>
+                <h3>CivicTrack</h3>
+                <p class="subtitle">Smart Urban Maintenance and Complaint Resolution System</p>
+                <p>A system that helps citizens report urban maintenance problems and helps authorities track and resolve those complaints faster.</p>
+                <a href="https://github.com/Sheik-Abdullah-0786" target="_blank" rel="noopener">View on GitHub</a>
+            </article>
+
+            <article class="card future">
+                <div class="art">
+                    <svg viewBox="0 0 160 100">
+                        <ellipse cx="80" cy="50" rx="26" ry="14"/>
+                        <path d="M62 42L44 26L32 46"/>
+                        <path d="M56 50L34 52L26 74"/>
+                        <path d="M62 58L46 76L38 92"/>
+                        <path d="M98 42L116 26L128 46"/>
+                        <path d="M104 50L126 52L134 74"/>
+                        <path d="M98 58L114 76L122 92"/>
+                        <rect x="70" y="26" width="20" height="18" rx="2"/>
+                        <line x1="67" y1="26" x2="93" y2="26"/>
+                        <circle cx="80" cy="12" r="3"/>
+                    </svg>
+                </div>
+                <span class="badge">Future plan</span>
+                <h3>Waste Collecting Hexapod</h3>
+                <p class="subtitle">Six-legged waste collecting robot</p>
+                <p>A planned project: a six-legged walking robot designed to collect waste on rough or uneven ground where wheeled robots struggle.</p>
+            </article>
+
+        </div>
+      </section>
+    <section id="contact" class="reveal">
+        <h2>Contact<i>.</i></h2>
+        <p class="lead">Let's work together. Reach me here:</p>
+        <div class="contact-list">
+            <a href="https://mail.google.com/mail/?view=cm&to=sheikabdullah0610@gmail.com" target="_blank" rel="noopener">Email: sheikabdullah0610@gmail.com</a>
+            <a href="https://www.linkedin.com/in/sheik-abdullah-a72257437" target="_blank" rel="noopener">View LinkedIn Profile</a>
+            <a href="https://github.com/Sheik-Abdullah-0786" target="_blank" rel="noopener">View GitHub Profile</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sheik Abdullah</p>
+    </footer>
+        <script>
+        (function () {
+            var d = document;
+            var root = d.documentElement;
+            function safe(fn) { try { fn(); } catch (e) {} }
+
+            root.classList.add('jsr');
+
+            safe(function () {
+                var count = d.getElementById('count');
+                var bar = d.getElementById('loadbar');
+                var n = 0;
+                var t = setInterval(function () {
+                    n += 2;
+                    if (n > 100) { n = 100; }
+                    count.textContent = n;
+                    bar.style.width = n + '%';
+                    if (n >= 100) {
+                        clearInterval(t);
+                        setTimeout(function () { root.classList.add('ready'); }, 250);
+                    }
+                }, 30);
+            });
+
+            safe(function () {
+                var progress = d.getElementById('progress');
+                window.addEventListener('scroll', function () {
+                    var h = root.scrollHeight - window.innerHeight;
+                    progress.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+                });
+            });
+
+            safe(function () {
+                var glow = d.getElementById('glow');
+                window.addEventListener('pointermove', function (e) {
+                    glow.style.setProperty('--x', e.clientX + 'px');
+                    glow.style.setProperty('--y', e.clientY + 'px');
+                });
+            });
+
+            safe(function () {
+                var tilt = d.getElementById('tilt');
+                tilt.addEventListener('pointermove', function (e) {
+                    var r = tilt.getBoundingClientRect();
+                    var px = (e.clientX - r.left) / r.width - 0.5;
+                    var py = (e.clientY - r.top) / r.height - 0.5;
+                    tilt.style.transform = 'perspective(700px) rotateY(' + (px * 20) + 'deg) rotateX(' + (-py * 20) + 'deg)';
+                });
+                function resetTilt() { tilt.style.transform = ''; }
+                tilt.addEventListener('pointerleave', resetTilt);
+                tilt.addEventListener('pointerup', resetTilt);
+            });
+
+            safe(function () {
+                var reveals = [].slice.call(d.querySelectorAll('.reveal'));
+                var nums = [].slice.call(d.querySelectorAll('.num'));
+
+                function inView(el, f) {
+                    var r = el.getBoundingClientRect();
+                    return r.top < window.innerHeight * f && r.bottom > 0;
+                }
+                function countUp(el) {
+                    var target = parseInt(el.getAttribute('data-count'), 10);
+                    var i = 0;
+                    var t = setInterval(function () {
+                        i++;
+                        el.textContent = Math.round(target * i / 30);
+                        if (i >= 30) { clearInterval(t); }
+                    }, 40);
+                }
+                function check() {
+                    reveals.forEach(function (el) {
+                        if (!el.classList.contains('show') && inView(el, 0.9)) {
+                            el.classList.add('show');
+                        }
+                    });
+                    nums.forEach(function (el) {
+                        if (!el.done && inView(el, 0.95)) {
+                            el.done = true;
+                            countUp(el);
+                        }
+                    });
+                }
+                window.addEventListener('scroll', check);
+                window.addEventListener('resize', check);
+                setInterval(check, 300);
+                check();
+            });
+
+            safe(function () {
+                var canvas = d.getElementById('fx');
+                var ctx = canvas.getContext('2d');
+                var W, H, dots = [];
+                function size() {
+                    W = canvas.width = window.innerWidth;
+                    H = canvas.height = window.innerHeight;
+                }
+                size();
+                window.addEventListener('resize', size);
+                for (var i = 0; i < 45; i++) {
+                    dots.push({
+                        x: Math.random() * W,
+                        y: Math.random() * H,
+                        r: Math.random() * 2 + 0.6,
+                        s: Math.random() * 0.6 + 0.2,
+                        a: Math.random() * 0.6 + 0.2
+                    });
+                }
+                setInterval(function () {
+                    ctx.clearRect(0, 0, W, H);
+                    dots.forEach(function (p) {
+                        p.y -= p.s * 1.5;
+                        p.x += Math.sin(p.y / 40) * 0.4;
+                        if (p.y < -5) { p.y = H + 5; p.x = Math.random() * W; }
+                        ctx.beginPath();
+                        ctx.arc(p.x, p.y, p.r, 0, 6.283);
+                        ctx.fillStyle = 'rgba(255,42,69,' + p.a + ')';
+                        ctx.fill();
+                    });
+                }, 33);
+            });
+        })();
+        </script>
+        
